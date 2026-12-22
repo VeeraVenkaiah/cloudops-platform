@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Veera's Cloud and DevOps engineering portfolio.">
+    <title>Veera | Cloud & DevOps Portfolio</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">Veera<span>.</span></a>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+            <h1>Building my journey in <span>Cloud & DevOps</span></h1>
+            <h2>System Engineer | AWS | Linux | DevOps</h2>
+            <p class="hero-description">
+                IT professional with experience in enterprise application support,
+                building practical skills in cloud infrastructure, automation
+                and DevOps engineering.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">Explore Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-card">
+            <div class="terminal-header">
+                <span></span><span></span><span></span>
+                <p>cloudops-terminal</p>
+            </div>
+            <div class="terminal-body">
+                <p><span class="terminal-green">$</span> whoami</p>
+                <p class="terminal-output">Cloud & DevOps Learner</p>
+                <p><span class="terminal-green">$</span> skills --list</p>
+                <p class="terminal-output">AWS · Linux · Docker</p>
+                <p class="terminal-output">Jenkins · Kubernetes · Terraform</p>
+                <p><span class="terminal-green">$</span> status</p>
+                <p class="terminal-success">Learning. Building. Improving.</p>
+                <span class="cursor">_</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <p class="section-label">GET TO KNOW ME</p>
+        <h2 class="section-title">About Me</h2>
+        <div class="about-card">
+            <p>
+                I am an Information Technology graduate and System Engineer
+                at Tata Consultancy Services (TCS), with experience supporting
+                enterprise applications in a production environment.
+            </p>
+            <p>
+                I am focused on developing hands-on expertise in AWS Cloud,
+                Linux administration, CI/CD and infrastructure automation.
+                I enjoy learning by building practical projects and improving
+                my engineering skills.
+            </p>
+            <p>
+                My goal is to grow into a Cloud and DevOps engineering role
+                where I can contribute to reliable, scalable infrastructure
+                and automated delivery workflows.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <p class="section-label">WHAT I WORK WITH</p>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">☁</div>
+                <h3>Cloud</h3>
+                <p>AWS, EC2, S3, IAM, VPC, EBS, CloudWatch</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⌘</div>
+                <h3>Operating Systems</h3>
+                <p>Linux, Ubuntu, command line, system administration</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⚙</div>
+                <h3>DevOps & CI/CD</h3>
+                <p>Git, GitHub, Jenkins, Maven</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">▣</div>
+                <h3>Containers</h3>
+                <p>Docker, Kubernetes</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⌁</div>
+                <h3>Infrastructure as Code</h3>
+                <p>Terraform, Ansible</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">◈</div>
+                <h3>Monitoring & Security</h3>
+                <p>CloudWatch, CloudTrail, SonarQube, Trivy, Checkov</p>
+            </div>
+        </div>
+        <p class="small-note">
+            Skills are presented as a learning and practical toolkit;
+            project experience will be documented as it is completed.
+        </p>
+    </section>
+
+    <section id="certifications" class="section">
+        <p class="section-label">PROFESSIONAL DEVELOPMENT</p>
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-grid">
+            <div class="cert-card">
+                <span class="cert-tag">AWS</span>
+                <h3>AWS Certified Solutions Architect – Associate</h3>
+                <p>Cloud architecture, AWS services and solution design.</p>
+            </div>
+            <div class="cert-card">
+                <span class="cert-tag">AWS</span>
+                <h3>AWS Certified DevOps Engineer – Professional</h3>
+                <p>DevOps practices, automation and deployment on AWS.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <p class="section-label">BUILDING IN PUBLIC</p>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-tag">CURRENT PROJECT</span>
+                <span class="project-status">In Progress</span>
+            </div>
+            <h3>CloudOps Portfolio Platform</h3>
+            <p>
+                A Java Spring Boot portfolio application being developed
+                as a practical DevOps project. The roadmap includes
+                containerization, CI/CD automation and cloud deployment.
+            </p>
+            <div class="tech-tags">
+                <span>Java 21</span>
+                <span>Spring Boot</span>
+                <span>Maven</span>
+                <span>Git</span>
+                <span>Thymeleaf</span>
+            </div>
+            <a href="https://github.com/VeeraVenkaiah/cloudops-platform"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+                View on GitHub ↗
+            </a>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <p class="section-label">LET'S CONNECT</p>
+        <h2 class="section-title">Have an opportunity or idea?</h2>
+        <p>
+            I am interested in Cloud and DevOps opportunities,
+            technical collaboration and connecting with fellow engineers.
+        </p>
+        <div class="contact-links">
+            <a href="https://github.com/VeeraVenkaiah"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="mailto:your.email@example.com">Email Me ↗</a>
+        </div>
+        <p class="small-note">Replace the email address with your actual email before publishing.</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Veera. Built with Java & Spring Boot.</p>
+    <p>Learning, building and growing in Cloud & DevOps.</p>
+</footer>
+
+</body>
+</html>
