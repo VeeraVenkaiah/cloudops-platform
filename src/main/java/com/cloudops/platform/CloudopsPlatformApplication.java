@@ -1,13 +1,21 @@
 package com.cloudops.platform;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class CloudopsPlatformApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(CloudopsPlatformApplication.class, args);
-	}
+    private static final Logger logger =
+            LoggerFactory.getLogger(CloudopsPlatformApplication.class);
 
+    public static void main(String[] args) {
+
+        SpringApplication.run(CloudopsPlatformApplication.class, args);
+
+        logger.info("CloudOps Platform started successfully!");
+        logger.info("Application is ready to serve requests.");
+    }
 }
