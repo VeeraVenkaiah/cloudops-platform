@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Veera's CloudOps Portfolio</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/css/contact.css}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">Veera<span>.</span></a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/#projects">Projects</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<main class="section contact-section">
+
+    <p class="section-label">LET'S CONNECT</p>
+
+    <h1 class="section-title">Contact Me</h1>
+
+    <p>
+        Have an opportunity or idea?
+        Send me a message.
+    </p>
+
+    <div th:if="${successMessage}"
+         class="success-message"
+         th:text="${successMessage}">
+    </div>
+
+    <form th:action="@{/contact}"
+          th:object="${contact}"
+          method="post">
+
+        <div>
+            <label for="name">Your Name</label>
+
+            <input type="text"
+                   id="name"
+                   th:field="*{name}"
+                   placeholder="Enter your name">
+
+            <small th:if="${#fields.hasErrors('name')}"
+                   th:errors="*{name}">
+            </small>
+        </div>
+
+        <div>
+            <label for="email">Email Address</label>
+
+            <input type="email"
+                   id="email"
+                   th:field="*{email}"
+                   placeholder="Enter your email">
+
+            <small th:if="${#fields.hasErrors('email')}"
+                   th:errors="*{email}">
+            </small>
+        </div>
+
+        <div>
+            <label for="message">Your Message</label>
+
+            <textarea id="message"
+                      th:field="*{message}"
+                      rows="6"
+                      placeholder="Write your message">
+            </textarea>
+
+            <small th:if="${#fields.hasErrors('message')}"
+                   th:errors="*{message}">
+            </small>
+        </div>
+
+        <button type="submit" class="btn primary-btn">
+            Send Message
+        </button>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>© 2026 Veera. Built with Java & Spring Boot.</p>
+</footer>
+
+</body>
+</html>
+
